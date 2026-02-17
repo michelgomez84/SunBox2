@@ -1,0 +1,30 @@
+{
+  "configurations": [
+    {
+      "name": "ESP-IDF",
+      "compilerPath": "C:/Users/josej/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc.exe",
+      "compileCommands": "${workspaceFolder}/compile_commands.json",
+      "includePath": [
+        "C:/esp/v5.5.2/esp-idf/components/**",
+        "${workspaceFolder}/**"
+      ],
+      "defines": [
+        "ESP_PLATFORM",
+        "IDF_VER=\"v5.5.2\"",
+        "SOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE"
+      ],
+      "browse": {
+        "path": [
+          "C:/esp/v5.5.2/esp-idf/components",
+          "${workspaceFolder}"
+        ],
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "cStandard": "c11",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "linux-gcc-x64",
+      "configurationProvider": "ms-vscode.cpptools"
+    }
+  ],
+  "version": 4
+}

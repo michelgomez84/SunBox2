@@ -1,0 +1,2 @@
+source D:/ESP Projects/Firmware/Firmware/Basic_Device_Testing/build/bootloader/gdbinit/symbols
+source D:/ESP Projects/Firmware/Firmware/Basic_Device_Testing/build/bootloader/gdbinit/connect
